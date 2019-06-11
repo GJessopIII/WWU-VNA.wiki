@@ -16,3 +16,5 @@ The software for the Arduino Nano is done through the Arduino IDE and is fairly 
 ### Python
 Python 3 in the Pycharm IDE was the means of the programming. The control of the Nano is done through sending commands through serial. Reading the data from the sound card is done by setting the desired input as your default device and then recording the signal with a certain amount of samples for a short period and then graphing them. This is accomplished with the numpy, matplotlib, sounddevice, time, serial, os, and datetime libraries. 
 
+## Results
+The thing works... ish
