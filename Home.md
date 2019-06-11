@@ -6,10 +6,10 @@ The base of theis project is to develop a low cost VNA. The route I took to achi
 
 ## Schematic
 The base of this project was built off of the v.5 design but pcb layout is different along with the addition of buffer amplifiers between the low pass filters and sound card. Also present on the pcb is two resistors going from ground to the outputs of the buffer amps to better match impedances.
-
+![](https://github.com/GJessopIII/WWU-VNA/blob/Gv.6/Wiki%20Pics/Schematic.png)
 ## PCB Design
 The layout of the pcb was made with the idea of keeping the low pass filters near their respective SMA ports and also keeping its semi-symmetrical. The space inside the pins of the Arduino was not utilized because of time restraints on ordering the pcb in time to get it built within the quarter so an improvement here would be to condense the layout even more and have less wasted space on the pcb.
-
+![](https://github.com/GJessopIII/WWU-VNA/blob/Gv.6/Wiki%20Pics/PCB.png)
 ## Software
 ### Arduino
 The software for the Arduino Nano is done through the Arduino IDE and is fairly simple. The Arduino base code was taken from the v.5 project and then repurposed. This was done by removing most any code that dealt with the previous versions TI launchpad and then adding in a function to chance the frequency. Overall this is a very short program but currently still has the old code in the file which is just commented out so that if needed one could access it quickly. 
