@@ -17,10 +17,10 @@ The software for the Arduino Nano is done through the Arduino IDE and is fairly 
 Python 3 in the Pycharm IDE was the means of the programming. The control of the Nano is done through sending commands through serial. Reading the data from the sound card is done by setting the desired input as your default device and then recording the signal with a certain amount of samples for a short period and then graphing them. This is accomplished with the numpy, matplotlib, sounddevice, time, serial, os, and datetime libraries. 
 
 ### Results
-The build works fundamentally. My software implementation is lacking and needs to be fleshed out along with possibly more extensive hardware testing. The control of the oscillator functions properly but there is cutoff on the top of the signal coming out of the opamp, this is most likely from to low a resistor value between that line and ground.
+The build works fundamentally. There are some issues but most can be ironed out in code. The control of the oscillator functions properly.
 ![](https://github.com/GJessopIII/WWU-VNA/blob/Gv.6/Wiki%20Pics/Error.jpg)
 
-In the current state my python program is in two halves, one that sets the com port, frequency, and data points the other that collects the data and generates the graphs. Ideally these would all be in one instance. The graphing of the fft seems to be fine but the graph of the wave is worrisome because it shows the signal being maxed at one volt which is at the far edge of operating range so it is most likely clipping. The reason for this is unknown at the moment but could be some internal mic gain somewhere. The second picture is of it on an open circuit for the DUT line.
+The first picture is of the fft and the second is the two waves with the smaller one with an open DUT line. 
 ![](https://github.com/GJessopIII/WWU-VNA/blob/Gv.6/Wiki%20Pics/FFT.png)
 ![](https://github.com/GJessopIII/WWU-VNA/blob/Gv.6/Wiki%20Pics/Wave.png)
 
