@@ -24,7 +24,8 @@ In the current state my python program is in two halves, one that sets the com p
 ![](https://github.com/GJessopIII/WWU-VNA/blob/Gv.6/Wiki%20Pics/FFT.png)
 ![](https://github.com/GJessopIII/WWU-VNA/blob/Gv.6/Wiki%20Pics/Wave.png)
 
-In the future it would be good to flesh out the software to have a sweep function and also include some reflection bridges. There is a lot of things that could be improved.
+In the future it would be good to flesh out the software to have a sweep function and also include some reflection bridges which could lead to a smith chart. There is a lot of things that could be improved. Another example of software improvement would be a calibration program.
 
+![](https://github.com/GJessopIII/WWU-VNA/blob/Gv.6/Wiki%20Pics/20190611_173154.jpg)
 # Usage
 If one were to want to use this design branch Gv.6 and acquire the Arduino, Gv.6 Analyzer Python files. The Arduino files are setup to run on an Arduino Nano using the old boot-loader. The python files are made with Python 3 and require the libraries: numpy, matplotlib, sounddevice, time, serial, os, and datetime. The Python program arduino_testing sets the frequency, number of samples, and what com port to use. The other python program sound_testing reads the data from the sound card and then graphs it into two graphs, an fft graph and a wave graph. 
