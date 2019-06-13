@@ -6,7 +6,7 @@ The base of this project is to develop a low cost VNA. The route I took to achie
 
 ## Schematic
 The base of this project was built off of the v.5 design but pcb layout is different along with the addition of buffer amplifiers between the low pass filters and sound card. Also present on the pcb is two resistors going from ground to the outputs of the buffer amps to better match impedances.
-![](https://github.com/GJessopIII/WWU-VNA/blob/Gv.6/Wiki%20Pics/Schematic.png)
+![](https://github.com/GJessopIII/WWU-VNA/blob/Gv.6/Wiki%20Pics/Schematic%202.PNG)
 ## PCB Design
 The layout of the pcb was made with the idea of keeping the low pass filters near their respective SMA ports and also keeping its semi-symmetrical. The space inside the pins of the Arduino was not utilized because of time restraints on ordering the pcb in time to get it built within the quarter so an improvement here would be to condense the layout even more and have less wasted space on the pcb. 
 ![](https://github.com/GJessopIII/WWU-VNA/blob/Gv.6/Wiki%20Pics/PCB.png)
